@@ -54,4 +54,4 @@ Each row is one rater's evaluation of one feedback comment. Raters were blind to
 
 Source essays come from the [PERSUADE 2.0 corpus](https://github.com/scrosseye/persuade_corpus_2.0). All personally identifiable information was removed; instructors and raters are referred to only by anonymized identifiers. The annotation protocol was approved by the relevant Institutional Review Board.
 
-The data is provided under a [CC BY-NC-SA 4.0 DEED Attribution-NonCommercial-ShareAlike 4.0 International license] (https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en)
+The data is provided under a CC BY-NC-SA 4.0 DEED Attribution-NonCommercial-ShareAlike 4.0 International license (https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en)
